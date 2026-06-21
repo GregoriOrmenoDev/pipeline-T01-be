@@ -43,8 +43,8 @@ jobs:
           file: dockerfile-gregori/Dockerfile
           push: true
           tags: |
-            ${{ secrets.DOCKERHUB_USERNAME_MITCHEL }}/farmagro-backend:latest
-            ${{ secrets.DOCKERHUB_USERNAME_MITCHEL }}/farmagro-backend:${{ github.sha }}
+            gregoriormenosanchez/pipeline-t01-be:latest
+            gregoriormenosanchez/pipeline-t01-be:${{ github.sha }}
 
       - name: Pipeline Finished
         run: echo "✅ Docker image pushed to DockerHub successfully"
